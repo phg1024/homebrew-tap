@@ -1,6 +1,6 @@
 cask "cadabra" do
-  version "1.5.1"
-  sha256 "c48137f37deed43ec4db5c0fb0883aa7ab80ca0ae3868d5df79958c6f44c5d9d"
+  version "1.5.2"
+  sha256 "8461c60bbbaca65ddd41d37636e655a196b1a5e40311405b21a625107773147a"
 
   url "https://github.com/phg1024/Cadabra/releases/download/v#{version}/Cadabra-#{version}.dmg"
   name "Cadabra"
